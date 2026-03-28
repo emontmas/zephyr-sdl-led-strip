@@ -1,0 +1,4 @@
+config LED_STRIP_SDL
+	bool "SDL emulated led strip display"
+	select HAS_SDL
+	depends on LED_STRIP && DT_HAS_ZEPHYR_SDL_LED_STRIP_ENABLED

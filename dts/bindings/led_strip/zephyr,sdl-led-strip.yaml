@@ -1,0 +1,6 @@
+description: |
+  SDL based led-strip display
+
+compatible: "zephyr,sdl-led-strip"
+
+include: led-strip.yaml
