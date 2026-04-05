@@ -17,4 +17,6 @@ void sdl_led_strip_cleanup_bottom(void** display)
 	if (*display) {
 		led_strip_display_free(*display);
 	}
+
+	*display = NULL;
 }
