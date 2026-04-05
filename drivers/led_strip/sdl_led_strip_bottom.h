@@ -9,6 +9,7 @@ extern "C" {
 
 int sdl_led_strip_init_bottom(void** display, size_t length, uint32_t led_per_row);
 void sdl_led_strip_cleanup_bottom(void** display);
+int sdl_led_strip_update_rgb_bottom(void* display, const void *pixels, size_t num_pixels);
 
 #ifdef __cplusplus
 }
