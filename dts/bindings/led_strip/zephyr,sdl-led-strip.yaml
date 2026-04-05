@@ -1,5 +1,7 @@
 description: |
-  SDL based led-strip display
+  SDL based led-strip display.
+
+  Note: color-mapping should be per led strip base bindings, but isn't relevant to this driver.
 
 compatible: "zephyr,sdl-led-strip"
 
