@@ -14,5 +14,7 @@ if(CONFIG_LED_STRIP_SDL)
     list(TRANSFORM LED_STRIP_DISPLAY_HEADERS_DIRECTORIES PREPEND "-I" OUTPUT_VARIABLE LED_STRIP_DISPLAY_HEADERS_DIRECTORIES_OPTIONS)
     target_compile_options(native_simulator INTERFACE "${LED_STRIP_DISPLAY_HEADERS_DIRECTORIES_OPTIONS}")
 
+    add_dependencies(native_simulator led_strip_display)
+
     add_subdirectory(drivers/led_strip)
 endif()
